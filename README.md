@@ -98,13 +98,7 @@
 
 🚩 GNews is A Happy and lightweight Python Package that searches Google News RSS Feed and returns a usable JSON
 response \
-🚩 As well as you can fetch full article (**No need to write scrappers for articles fetching anymore**) \
-🚩 Scraping a lot of articles and your IP keeps getting blocked? Route GNews requests through [RapidProxy](https://www.rapidproxy.io/?ref=gnews&utm_source=github&utm_medium=readme&utm_campaign=gnews) residential proxies to keep pulling full articles without getting rate-limited. GNews users get 10% off with code `RAPID10`.
-
-<a href="https://www.rapidproxy.io/?ref=gnews&utm_source=github&utm_medium=readme&utm_campaign=gnews">
-  <img src="https://github.com/ranahaani/GNews/raw/master/imgs/rapidproxy-banner.png" alt="RapidProxy — Residential and ISP Proxies for Web Scraping" width="100%">
-</a>
-<p align="center"><sub><a href="https://www.rapidproxy.io/?ref=gnews&utm_source=github&utm_medium=readme&utm_campaign=gnews">Try RapidProxy</a> — 90M+ residential IPs with smart rotation, sticky sessions and non-expiring traffic, from $0.55/GB. Get 10% off with code <b>RAPID10</b>.</sub></p>
+🚩 As well as you can fetch full article (**No need to write scrappers for articles fetching anymore**)
 
 Google News cover across **141+ countries** with **41+ languages**. On the bottom left side of the Google News page you
 may find a `Language & region` section where you can find all of the supported combinations.
@@ -466,26 +460,6 @@ google_news = GNews(
 
 articles = google_news.get_news('artificial intelligence')
 ```
-
-### Recommended provider
-
-GNews is sponsored by [RapidProxy](https://www.rapidproxy.io/?ref=gnews&utm_source=github&utm_medium=docs&utm_campaign=gnews), which is what the maintainer uses for high-volume runs. It offers 90M+ residential IPs, smart rotation, sticky sessions and native static ISP IPs, with traffic that does not expire. Pricing starts at $0.55/GB, and the code `RAPID10` gives GNews users 10% off.
-
-```python
-from gnews import GNews
-
-RAPIDPROXY = 'http://YOUR_USERNAME:YOUR_PASSWORD@YOUR_PROXY_HOST:YOUR_PORT'
-
-google_news = GNews(
-    proxy={'http': RAPIDPROXY, 'https': RAPIDPROXY},
-    max_retries=3,
-)
-
-articles = google_news.get_news('artificial intelligence')
-full = google_news.get_full_article(articles[0]['url'])
-```
-
-Replace `YOUR_USERNAME`, `YOUR_PASSWORD`, `YOUR_PROXY_HOST` and `YOUR_PORT` with the values generated in your RapidProxy dashboard. Sticky sessions are useful when you want consecutive requests to keep the same exit IP; rotating sessions are better for spreading a large crawl across many IPs.
 
 ### Tips
 

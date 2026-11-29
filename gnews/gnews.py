@@ -60,8 +60,7 @@ class GNews:
             ``get_full_article``). Either a dict ``{"http": url, "https": url}`` or a single
             proxy URL string such as ``"http://USER:PASS@HOST:PORT"``, which is used for both
             schemes. If omitted, GNews falls back to the ``GNEWS_PROXY_URL`` environment
-            variable. See the "Using GNews Behind a Proxy" guide (RapidProxy is the documented
-            default provider).
+            variable. See the "Using GNews Behind a Proxy" guide.
         :param searchapi_key: Optional SearchAPI key to enable the paid backend
         :param max_retries: Maximum retry attempts on HTTP 429 responses from Google News.
             Set to 0 to disable retries and raise immediately. Defaults to 3.
