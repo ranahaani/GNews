@@ -31,28 +31,7 @@ google_news = GNews(
 articles = google_news.get_news('artificial intelligence')
 ```
 
-## Default provider: RapidProxy
-
-RapidProxy is the documented default proxy provider for GNews. GNews is sponsored by [RapidProxy](https://www.rapidproxy.io/?ref=gnews&utm_source=github&utm_medium=docs&utm_campaign=gnews), which is what the maintainer uses for high-volume runs.
-
-It provides 90M+ residential IPs with smart rotation, sticky sessions, and native static ISP IPs. Traffic does not expire, which matters if your scraping is bursty rather than continuous. Pricing starts at $0.55/GB, and the code `RAPID10` gives GNews users 10% off.
-
-```python
-from gnews import GNews
-
-google_news = GNews(
-    proxy='http://YOUR_USERNAME:YOUR_PASSWORD@YOUR_PROXY_HOST:YOUR_PORT',
-    max_retries=3,
-)
-
-articles = google_news.get_news('artificial intelligence')
-full = google_news.get_full_article(articles[0]['url'])  # also goes through the proxy
-print(full['text'][:200])
-```
-
-Replace `YOUR_USERNAME`, `YOUR_PASSWORD`, `YOUR_PROXY_HOST` and `YOUR_PORT` with the values generated in your RapidProxy dashboard.
-
-### Proxy-Seller
+## Proxy-Seller
 
 [Proxy-Seller](https://proxy-seller.com/?partner=B5C45244DC484560) offers datacenter IPv4 and IPv6, ISP, residential, and mobile proxies. The promo code `GNEWS` gives GNews readers 15% off.
 
