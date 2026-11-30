@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.4 (2026-11-30)
+
+### Changed
+- Removed RapidProxy sponsor placement.
+
 ## 0.8.3 (2026-10-09)
 
 ### Added
