@@ -43,6 +43,18 @@ google_news = GNews(proxy='http://USER:PASS@HOST:PORT')
 articles = google_news.get_news('artificial intelligence')
 ```
 
+## Byteful
+
+[Byteful](https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=gnews_github_sponsorship) supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code `GNEWS10` for 10% off residential proxies.
+
+```python
+from gnews import GNews
+
+google_news = GNews(proxy='http://USER:PASS@HOST:PORT')
+
+articles = google_news.get_news('artificial intelligence')
+```
+
 ## Rotating vs sticky sessions
 
 Use **rotating** sessions for the search call itself. Each request goes out from a different IP, which is exactly what you want when spreading a large crawl.

@@ -16,6 +16,14 @@
 </a>
 <p align="center"><sub>Sponsored by <a href="https://www.searchapi.io/google-news?utm_source=github&utm_medium=sponsorship&utm_campaign=google_news_api&utm_content=ranahaani_GNews">SearchApi</a></sub></p>
 
+<!-- SPONSOR: Byteful -->
+<p align="center">
+  <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=gnews_github_sponsorship">
+    <img src="https://github.com/ranahaani/GNews/raw/master/imgs/byteful-banner.png" alt="Byteful — ethically sourced residential, mobile, ISP and datacenter proxies" width="60%">
+  </a>
+</p>
+<p align="center"><sub>Sponsored by <a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=gnews_github_sponsorship">Byteful</a> — Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code <b>GNEWS10</b>: 10% off residential proxies.</sub></p>
+
 > **Related: [gnews-agent](https://github.com/ranahaani/gnews-agent)** — persistent, semantic news intelligence for AI agents, built on GNews. Fetch, dedupe, embed, and query articles from Python, a CLI, or an MCP server. `pip install gnews-agent` · [guide](#related-gnews-agent)
 
 <!-- PROJECT LOGO -->
