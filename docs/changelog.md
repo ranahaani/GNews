@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.5 (2026-12-04)
+
+### Changed
+- Added Byteful sponsor placement (README and proxies guide).
+
 ## 0.8.4 (2026-11-30)
 
 ### Changed
