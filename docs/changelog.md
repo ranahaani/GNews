@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.6 (2026-12-07)
+
+### Changed
+- Updated the Byteful sponsor banner to the same display size as the SearchApi banner.
+
 ## 0.8.5 (2026-12-04)
 
 ### Changed
